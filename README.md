@@ -116,15 +116,50 @@ Multi-tenant SaaS, event-driven services, GenAI workflows, CI/CD and production 
 
 **Core engineering**
 
-![Core stack](https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,nextjs,python,fastapi,go,rust,cpp&perline=11)
+<sub>Languages</sub>
+
+![Languages](https://skillicons.dev/icons?i=ts,js,python,go,rust,ruby,c,cpp&perline=8)
+
+<sub>JavaScript / TypeScript</sub>
+
+![JavaScript frameworks](https://skillicons.dev/icons?i=nodejs,nestjs,nextjs,express,react,angular,vue,bun&perline=8)
+
+<sub>Python</sub>
+
+![Python frameworks](https://skillicons.dev/icons?i=django,fastapi,flask&perline=3)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
+
+<sub>Ruby</sub>
+
+![Ruby frameworks](https://skillicons.dev/icons?i=rails&perline=1)
+
+<sub>Go</sub>
+
+![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white) ![Echo](https://img.shields.io/badge/Echo-00ADD8?style=flat-square&logo=go&logoColor=white) ![Fiber](https://img.shields.io/badge/Fiber-00ADD8?style=flat-square&logo=go&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white)
+
+<sub>Rust</sub>
+
+![Axum](https://img.shields.io/badge/Axum-B7410E?style=flat-square&logo=rust&logoColor=white) ![Actix Web](https://img.shields.io/badge/Actix_Web-B7410E?style=flat-square&logo=rust&logoColor=white) ![Tokio](https://img.shields.io/badge/Tokio-B7410E?style=flat-square&logo=rust&logoColor=white)
 
 **Data, cloud & platform**
 
-![Platform stack](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,aws,azure,gcp,docker,kubernetes,terraform&perline=11)
+<sub>Data & messaging</sub>
+
+![Data stack](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,supabase,prisma,kafka,rabbitmq,elasticsearch,graphql&perline=11)
+
+<sub>Cloud & infrastructure</sub>
+
+![Platform stack](https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,docker,kubernetes,terraform,nginx,linux&perline=10)
 
 **Delivery & quality**
 
-![Delivery stack](https://skillicons.dev/icons?i=githubactions,gitlab,jenkins,grafana,prometheus,selenium,postman,git,linux&perline=9)
+<sub>CI/CD & version control</sub>
+
+![Delivery stack](https://skillicons.dev/icons?i=git,githubactions,gitlab,jenkins&perline=4)
+
+<sub>Testing & observability</sub>
+
+![Quality stack](https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,postman,grafana,prometheus&perline=7)
 
 </div>
 
